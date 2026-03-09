@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global & BD Gaming Job Portal | Remote Careers</title>
+    <!-- Google Fonts for Professional Look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS Settings for Responsive & Trusted Design */
+        :root {
+            --primary-color: #1a1a2e;
+            --secondary-color: #16213e;
+            --accent-color: #e94560;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+
+        /* Header & Telegram Section */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .logo { font-size: 24px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+        .logo i { color: var(--accent-color); }
+        
+        .telegram-btn {
+            background-color: #0088cc;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+        }
+        .telegram-btn:hover { background-color: #006699; transform: scale(1.05); }
+
+        /* Ad Containers - Made responsive so 728px ads don't break mobile */
+        .ad-container {
+            width: 100%;
+            overflow-x: auto;
+            text-align: center;
+            padding: 15px 0;
+            background: #fff;
+            margin: 10px 0;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 5%;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            gap: 30px;
+        }
+        .hero-content { flex: 1; }
+        .hero-content h1 { font-size: 2.5rem; margin-bottom: 20px; line-height: 1.2; }
+        .hero-content p { font-size: 1.1rem; margin-bottom: 30px; color: #ccc; }
+        .hero-image { flex: 1; text-align: right; }
+        .hero-image img { max-width: 100%; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+
+        /* Call to Action Buttons */
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+            text-align: center;
+        }
+        .cta-btn:hover { background-color: #d13d56; transform: translateY(-3px); box-shadow: 0 6px 20px rgba(233, 69, 96, 0.6); }
+
+        /* Job Categories / Features */
+        .jobs-section { padding: 50px 5%; text-align: center; }
+        .section-title { font-size: 2rem; margin-bottom: 40px; color: var(--primary-color); }
+        
+        .job-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .job-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            padding-bottom: 20px;
+        }
+        .job-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .job-card img { width: 100%; height: 200px; object-fit: cover; }
+        .job-card h3 { padding: 20px 15px 10px; font-size: 1.4rem; color: var(--primary-color); }
+        .job-card p { padding: 0 15px 20px; color: #666; font-size: 0.95rem; }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 30px 5%;
+            margin-top: 40px;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; text-align: center; padding: 40px 5%; }
+            .hero-content h1 { font-size: 2rem; }
+            .hero-image { width: 100%; margin-top: 20px; }
+            header { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo"><i class="fas fa-gamepad"></i> BD Gaming Careers</div>
+        <a href="https://t.me/+x6FDZ0s35oU0ZmU1" target="_blank" class="telegram-btn">
+            <i class="fab fa-telegram-plane"></i> Join Our Telegram
+        </a>
+    </header>
+
+    <!-- TOP AD SECTION -->
+    <div class="ad-container">
+        <script>
+            atOptions = {
+                'key' : '24e8c9464e398c6c3d81d2611dfe4003',
+                'format' : 'iframe',
+                'height' : 90,
+                'width' : 728,
+                'params' : {}
+            };
+        </script>
+        <script src="https://www.highperformanceformat.com/24e8c9464e398c6c3d81d2611dfe4003/invoke.js"></script> 
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Start Your Premium Career in the Gaming Industry</h1>
+            <p>We connect talented individuals from Bangladesh and globally with top-tier USA and international game development companies. Apply now for Game Testing, Development, and Support roles.</p>
+            <!-- Button Link 1 -->
+            <a href="https://data527.click/ec93b5cd0ec0d1f251a9/962c68061f/?placementName=default" target="_blank" class="cta-btn">View Premium Jobs</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Professional Esports and Gaming Setup">
+        </div>
+    </section>
+
+    <!-- Job Opportunities Section -->
+    <section class="jobs-section">
+        <h2 class="section-title">Latest Gaming Opportunities</h2>
+        <div class="job-grid">
+            
+            <!-- Job Card 1 -->
+            <div class="job-card">
+                <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Game Tester Job">
+                <h3>Video Game Tester</h3>
+                <p>Play unreleased games, find bugs, and report issues. Perfect for passionate gamers looking to enter the industry. Remote work available.</p>
+                <!-- Button Link 2 -->
+                <a href="https://data527.click/ec93b5cd0ec0d1f251a9/962c68061f/?placementName=default" target="_blank" class="cta-btn" style="padding: 10px 25px; font-size: 1rem;">Apply for QA Tester</a>
+            </div>
+
+            <!-- Job Card 2 -->
+            <div class="job-card">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Game Developer Job">
+                <h3>Game Developer / Designer</h3>
+                <p>Join international studios. We are looking for Unity and Unreal Engine developers for next-gen projects. High salary brackets.</p>
+                <!-- Button Link 3 -->
+                <a href="https://data527.click/ec93b5cd0ec0d1f251a9/962c68061f/?placementName=default" target="_blank" class="cta-btn" style="padding: 10px 25px; font-size: 1rem;">Apply for Developer</a>
+            </div>
+
+            <!-- Job Card 3 -->
+            <div class="job-card">
+                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Customer Support Gaming">
+                <h3>Player Support Specialist</h3>
+                <p>Help players globally with their in-game issues, account recoveries, and billing. Excellent English communication required.</p>
+                <!-- Extra Button using same link to maintain design -->
+                <a href="https://data527.click/ec93b5cd0ec0d1f251a9/962c68061f/?placementName=default" target="_blank" class="cta-btn" style="padding: 10px 25px; font-size: 1rem;">Apply for Support</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BOTTOM AD SECTION (Multiple Ads as Requested) -->
+    <div class="ad-container" style="background: transparent;">
+        <h3 style="color: #999; margin-bottom: 20px; font-size: 14px;">Sponsored Partners</h3>
+        
+        <!-- Ad 1 -->
+        <script>atOptions = {'key' : '24e8c9464e398c6c3d81d2611dfe4003','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/24e8c9464e398c6c3d81d2611dfe4003/invoke.js"></script> <br><br>
+
+        <!-- Ad 2 -->
+        <script>atOptions = {'key' : '24e8c9464e398c6c3d81d2611dfe4003','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/24e8c9464e398c6c3d81d2611dfe4003/invoke.js"></script> <br><br>
+
+        <!-- Ad 3 -->
+        <script>atOptions = {'key' : '24e8c9464e398c6c3d81d2611dfe4003','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/24e8c9464e398c6c3d81d2611dfe4003/invoke.js"></script> <br><br>
+        
+        <!-- Ad 4 -->
+        <script>atOptions = {'key' : '24e8c9464e398c6c3d81d2611dfe4003','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/24e8c9464e398c6c3d81d2611dfe4003/invoke.js"></script> <br><br>
+
+        <!-- Ad 5 -->
+        <script>atOptions = {'key' : '24e8c9464e398c6c3d81d2611dfe4003','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/24e8c9464e398c6c3d81d2611dfe4003/invoke.js"></script> <br><br>
+
+        <!-- Ad 6 -->
+        <script>atOptions = {'key' : '24e8c9464e398c6c3d81d2611dfe4003','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/24e8c9464e398c6c3d81d2611dfe4003/invoke.js"></script> <br><br>
+
+        <!-- Ad 7 -->
+        <script>atOptions = {'key' : '24e8c9464e398c6c3d81d2611dfe4003','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/24e8c9464e398c6c3d81d2611dfe4003/invoke.js"></script> <br><br>
+        
+        <!-- Ad 8 -->
+        <script>atOptions = {'key' : '24e8c9464e398c6c3d81d2611dfe4003','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/24e8c9464e398c6c3d81d2611dfe4003/invoke.js"></script>
+    </div>
+
+    <!-- Footer & Tracking -->
+    <footer>
+        <p>&copy; 2024 BD Gaming Careers. All rights reserved. Trusted Global Job Portal.</p>
+        <div style="margin-top: 20px;">
+            <!-- Histats.com  START  (aync)-->
+            <script type="text/javascript">var _Hasync= _Hasync|| [];
+            _Hasync.push(['Histats.start', '1,4879532,4,0,0,0,00010000']);
+            _Hasync.push(['Histats.fasi', '1']);
+            _Hasync.push(['Histats.track_hits', '']);
+            (function() {
+            var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+            hs.src = ('//s10.histats.com/js15_as.js');
+            (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+            })();</script>
+            <noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4879532&101" alt="site hit counter" border="0"></a></noscript>
+            <!-- Histats.com  END  -->
+        </div>
+    </footer>
+
+</body>
+</html>
